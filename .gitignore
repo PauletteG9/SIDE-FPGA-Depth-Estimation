@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Model weights & large binaries
+*.pt
+*.pth
+*.h5
+*.onnx
+*.bit
+*.bin
+
+# Vivado project files (large)
+*.xpr
+*.jou
+*.log
+*.str
+.Xil/
+vivado_*.backup.jou
+vivado_*.backup.log
+
+# RTL generated files (re-generate with nngen_convert.py)
+rtl/
+
+# Dataset / images (add selectively)
+data/
+*.yuv
+*.raw
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
